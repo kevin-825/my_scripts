@@ -124,6 +124,7 @@ enable_git_credential_cache() {
 # Execute (Caching for 86400 seconds = 24 hours)
 enable_git_credential_cache 86400
 
+sudo groupadd docker
 sudo usermod -aG docker $USER
 newgrp docker
 
